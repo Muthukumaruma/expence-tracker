@@ -12,7 +12,7 @@ const fmt = (n: number) =>
   new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' }).format(n);
 
 // ─── TransactionItem ─────────────────────────────────────────────────────────
-
+edwedewd
 interface ItemProps extends Transaction {
   onDelete: (id: string, description: string) => void;
 }
